@@ -1,0 +1,7 @@
+clauses:
+  - name: Debt Incurrence
+    text: |
+      The Company and its Restricted Subsidiaries shall not Incur additional Indebtedness unless, on a pro forma basis, the Fixed Charge Coverage Ratio is at least 2.25 to 1.0, and no Default or Event of Default exists.
+  - name: Restricted Payments
+    text: |
+      Neither the Company nor any Restricted Subsidiary shall make any Restricted Payments if a Default has occurred and is continuing or would result therefrom.

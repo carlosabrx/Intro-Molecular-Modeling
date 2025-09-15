@@ -1,0 +1,4 @@
+feeds:
+  - https://www.reuters.com/finance/markets/us/rss
+  - https://www.ft.com/companies/banking?format=rss
+  - https://www.bloomberg.com/feeds/podcasts/masters_in_business.xml

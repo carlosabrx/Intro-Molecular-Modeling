@@ -1,0 +1,7 @@
+clauses:
+  - name: Debt Incurrence
+    text: |
+      The Company shall not, and shall not permit any Restricted Subsidiary to, Incur any Indebtedness unless the Fixed Charge Coverage Ratio would be at least 2.0x after giving pro forma effect to such Incurrence and the application of proceeds therefrom.
+  - name: Restricted Payments
+    text: |
+      The Company shall not, and shall not permit any Restricted Subsidiary to, directly or indirectly, declare or make any Restricted Payment unless, at the time of and after giving effect to such Restricted Payment, no Default has occurred and is continuing.

@@ -1,0 +1,12 @@
+competitors:
+  - name: ExampleCorp
+    url: https://www.example.com
+    category: Data Provider
+    feature_pages:
+      - https://www.example.com/features
+      - https://www.example.com/platform
+  - name: RivalTech
+    url: https://www.rivaltech.com
+    category: Analytics
+    feature_pages:
+      - https://www.rivaltech.com/product
