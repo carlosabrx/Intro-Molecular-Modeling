@@ -1,0 +1,19 @@
+THIS INDENTURE
+
+1. Definitions
+The following terms shall have the following meanings.
+
+2. Restricted Payments
+The Company shall not, and shall not permit any of its subsidiaries to, directly or indirectly make any Restricted Payment, except as permitted by this Indenture.
+
+3. Change of Control
+Upon the occurrence of a Change of Control, each Holder shall have the right to require the Company to repurchase all or any part of such Holder's Notes at a purchase price equal to 101% of the principal amount thereof, plus accrued and unpaid interest.
+
+4. Incurrence of Indebtedness
+The Company shall not incur any additional Indebtedness unless the Fixed Charge Coverage Ratio would be at least 2.0 to 1.0 after giving effect thereto.
+
+5. Liens
+The Company shall not, and shall not permit any Restricted Subsidiary to, create or incur any Lien upon any of its property or assets, except Permitted Liens.
+
+6. Miscellaneous
+This Indenture may be executed in counterparts.

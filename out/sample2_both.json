@@ -1,0 +1,11 @@
+{
+  "regex": {
+    "restricted_payments": [],
+    "change_of_control": []
+  },
+  "llm": {
+    "restricted_payments": [],
+    "change_of_control": [],
+    "_error": "Optional dependency 'openai' not installed. Install with: pip install openai"
+  }
+}
