@@ -1,0 +1,13 @@
+CREDIT AGREEMENT
+
+ARTICLE I. DEFINITIONS
+As used in this Agreement, capitalized terms have the meanings set forth below.
+
+ARTICLE VI. NEGATIVE COVENANTS
+Section 6.04. Restricted Payments. Borrower shall not make any Restricted Payment unless the Payment Conditions are satisfied.
+
+Section 6.08. Change of Control. Upon a Change of Control, the Obligations may be accelerated at the election of the Required Lenders.
+
+Section 6.01. Indebtedness. Borrower shall not create, incur, assume, or suffer to exist any Indebtedness other than Permitted Indebtedness.
+
+Section 6.02. Liens. Borrower shall not create, incur, assume, or suffer to exist any Lien upon any of its property or assets, whether now owned or hereafter acquired, other than Permitted Liens.

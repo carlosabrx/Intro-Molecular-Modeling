@@ -1,0 +1,16 @@
+{
+  "regex": {
+    "restricted_payments": [
+      {
+        "title": "Restricted Payments",
+        "snippet": "The Company shall not, and shall not permit any of its subsidiaries to, directly or indirectly make any Restricted Payment, except as permitted by this Indenture."
+      }
+    ],
+    "change_of_control": [
+      {
+        "title": "Change of Control",
+        "snippet": "Upon the occurrence of a Change of Control, each Holder shall have the right to require the Company to repurchase all or any part of such Holder's Notes at a purchase price equal to 101% of the principal amount thereof, plus accrued and unpaid interest."
+      }
+    ]
+  }
+}
